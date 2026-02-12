@@ -203,7 +203,7 @@ Repository: https://github.com/Xley9/ProofStamp
 ### NOCH OFFEN ❌
 - [ ] Fehler beheben: Länder/Regionen für geschlossenen Test auswählen
 - [ ] Fehler beheben: Berechtigungen für Fotos/Videos erklären (Kamera-Nutzung begründen)
-- [ ] 12 Tester finden (6 haben zugesagt, 6 fehlen noch)
+- [ ] 12 Tester finden (11 haben zugesagt, 1 fehlt noch)
 - [ ] E-Mail-Liste in Play Console erstellen und Tester eintragen
 - [ ] Geschlossenen Test veröffentlichen
 - [ ] Test-Link an alle 12 Tester schicken
@@ -223,7 +223,7 @@ Repository: https://github.com/Xley9/ProofStamp
 - Tester brauchen ein Google-Konto + Android-Handy
 - Test-Link wird nach Veröffentlichung des geschlossenen Tests angezeigt
 - Tester müssen Link öffnen → "Tester werden" → App installieren → 14 Tage behalten
-- 6 Tester bestätigt, 6 noch offen
+- 11 Tester bestätigt, 1 noch offen
 
 ---
 
