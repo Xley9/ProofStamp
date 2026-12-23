@@ -1,5 +1,12 @@
 apply plugin: 'com.android.application'
 
+// Signing passwords live in android/keystore.properties, which is not in git.
+def keystoreProps = new Properties()
+def keystorePropsFile = rootProject.file('keystore.properties')
+if (keystorePropsFile.exists()) {
+    keystorePropsFile.withInputStream { keystoreProps.load(it) }
+}
+
 android {
     namespace "com.xley9.proofstamp"
     compileSdk rootProject.ext.compileSdkVersion
@@ -19,9 +26,9 @@ android {
     signingConfigs {
         release {
             storeFile file('../../proofstamp-release.keystore')
-            storePassword 'proofstamp2026'
+            storePassword keystoreProps['storePassword']
             keyAlias 'proofstamp'
-            keyPassword 'proofstamp2026'
+            keyPassword keystoreProps['keyPassword']
         }
     }
     buildTypes {
